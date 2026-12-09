@@ -76,3 +76,6 @@
 ```bash
 uv run streamlit run app.py
 ```
+
+#展示區
+<img width="1901" height="903" alt="螢幕擷取畫面 2026-12-09 111204" src="https://github.com/user-attachments/assets/0e148494-5a04-4d48-b55e-6006ddc7bbcc" />
